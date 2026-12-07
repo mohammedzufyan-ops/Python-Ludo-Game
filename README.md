@@ -35,3 +35,5 @@ python ludo_game.py
 
 ## Rule note
 This is an original educational implementation of classic Ludo rules and a Ludo King-inspired visual layout. It is not affiliated with or a copy of the proprietary Ludo King software. Online multiplayer, accounts, ads, in-app purchases and proprietary Ludo King assets are not included.
+# Python-Ludo-Game
+A Ludo game developed using Python and Pygame
